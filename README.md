@@ -20,9 +20,10 @@ treebythestream-archive/
 │   ├── style.css         디자인 (색·타이포·레이아웃)
 │   └── app.js            분류 필터 · 검색 · 영상 재생
 ├── data/
-│   ├── word-388.json     오늘의 말씀 388일차 대본 (work/scripts/388v2.json 사본)
+│   ├── word-389.json     오늘의 말씀 389일차 대본 (work/scripts/389.json 사본)
+│   ├── word-388.json     지난 말씀 388일차 대본 (보관용)
 │   ├── songs.json        찬양·프로젝트 카드 목록 (곡명·구절·가사·발매 상태)
-│   └── words.json        유튜브 채널 정보 + 지난 말씀 13편
+│   └── words.json        유튜브 채널 정보 + 지난 말씀 14편
 ├── build.py              data/*.json → index.html 생성기
 ├── deploy.sh             GitHub Pages 배포 (저장소가 준비된 뒤)
 └── preview/              검증용 스크린샷
@@ -40,7 +41,8 @@ python3 -m http.server 8807
 
 ## 내용 갱신
 
-1. 오늘의 말씀을 바꿀 때: `data/word-388.json`을 새 일차 대본(예: `work/scripts/389.json`)으로 교체하고 `build.py`의 388 표기(제목·구절·영상 ID·날짜)를 함께 고칩니다. (QT 자료는 이 폴더에 넣지 않습니다.)
+1. 오늘의 말씀을 바꿀 때: `data/word-389.json`을 새 일차 대본(예: `work/scripts/390.json`)으로 교체하고, `build.py`의 `DAY`·`DATE`·`MAIN_ID`·`SHORT_ID`와 본문 구절(`verse`)·소개 문단(`feat-desc`)을 함께 고칩니다. (QT 자료는 이 폴더에 넣지 않습니다.)
+   내려온 편은 `data/words.json`의 `recent` 맨 앞에 한 줄로 넣습니다.
 2. 곡을 추가할 때: `data/songs.json`의 `items`에 카드를 하나 더 넣습니다.
    `status`는 `released`(배포 완료) / `soon`(발매 예정) / `plan`(준비 중).
 3. 지난 말씀은 `data/words.json`의 `recent`에 한 줄 추가합니다.
@@ -60,12 +62,12 @@ python3 -m http.server 8807
 권한을 건드리지 않고 올리는 방법도 있습니다. 저장소 화면에서 **Add file → Upload files**로
 `index.html`, `assets/`, `data/`를 끌어다 놓고 Commit → Settings → Pages에서 같은 설정을 하면 됩니다.
 
-## 확인한 출처 (2026-12-13)
+## 확인한 출처 (2026-12-14 갱신)
 
-- 388일차 본편 `https://youtu.be/vdklT2UuLL8`, 쇼츠 `https://youtube.com/shorts/oi64X_T4Mss` — YouTube oEmbed로 제목·채널(`@Sunlit_namu`) 확인
+- 389일차 본편 `https://youtu.be/-eIHfk64WcM`, 쇼츠 `https://youtube.com/shorts/Xg8zPmQDx_s` — YouTube oEmbed로 제목(`주기도문과 말씀 389일차 | 두려운 밤, 누가 내 손을 잡아 줄까? · 이사야 41:10`)·채널(`@Sunlit_namu`) 확인
 - 지난 말씀 375~387일차 13편 — 채널 RSS(`UCbrhdv_Z3i4EehH6fVdjmnQ`)에서 제목·영상 ID·게시일 확인
 - 곡 정보·발매 상태·가사 — `documents/`의 릴리즈 메타데이터와 2026-12-10~12 대화 기록에서 확인한 값
-- 성경 본문 — 개역한글판, 388일차 본문은 대본 원문 그대로
+- 성경 본문 — 개역한글판, 389일차 본문은 대본 원문 그대로
 
 ## 아직 정하지 않은 것
 

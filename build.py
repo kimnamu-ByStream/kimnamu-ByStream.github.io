@@ -3,7 +3,7 @@
 """
 TreeBytheStream 아카이브 — 정적 index.html 생성기
 사용: python3 build.py
-입력: data/word-388.json (오늘의 말씀 대본),
+입력: data/word-389.json (오늘의 말씀 대본),
       data/songs.json (찬양 목록), data/words.json (지난 말씀 목록)
 출력: index.html
 
@@ -19,7 +19,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-388.json")
+word = load("word-389.json")
 songs = load("songs.json")
 words = load("words.json")
 
@@ -49,46 +49,54 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = "너희 염려를 다 주께 맡겨 버리라 이는 저가 너희를 권고하심이니라"
-featured_tags = "베드로전서"
+verse = ("두려워하지 말라 내가 너와 함께 함이니라<br>"
+         "놀라지 말라 나는 네 하나님이 됨이니라<br>"
+         "내가 너를 굳세게 하리라 참으로 너를 도와 주리라<br>"
+         "참으로 나의 의로운 오른손으로 너를 붙들리라")
+featured_tags = "이사야"
+DAY = 389
+DATE = "2026-12-14"
+MAIN_ID = "-eIHfk64WcM"
+SHORT_ID = "Xg8zPmQDx_s"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
   <header class="feat-head">
-    <p class="eyebrow"><span class="dot"></span>오늘의 말씀 · 388일차</p>
+    <p class="eyebrow"><span class="dot"></span>오늘의 말씀 · {DAY}일차</p>
     <h2 class="feat-title">{esc(word['title'])}</h2>
-    <p class="feat-ref">{word['ref']} <span class="sep">·</span> 2026-12-12 <span class="sep">·</span> 본편 + 쇼츠</p>
+    <p class="feat-ref">{word['ref']} <span class="sep">·</span> {DATE} <span class="sep">·</span> 본편 + 쇼츠</p>
     <blockquote class="verse">
       <p class="verse-text">{verse}</p>
-      <cite>베드로전서 5:7 · 개역한글</cite>
+      <cite>{word['ref']} · 개역한글</cite>
     </blockquote>
   </header>
 
   <div class="feat-grid">
     <div class="feat-media">
-      <div class="video" data-yt="vdklT2UuLL8" data-title="주기도문과 말씀 388일차 본편">
-        <img src="https://i.ytimg.com/vi/vdklT2UuLL8/maxresdefault.jpg"
-             onerror="this.src='https://i.ytimg.com/vi/vdklT2UuLL8/hqdefault.jpg'"
-             alt="388일차 본편 영상 썸네일" loading="lazy">
-        <button class="play" type="button" aria-label="388일차 본편 영상 재생">
+      <div class="video" data-yt="{MAIN_ID}" data-title="주기도문과 말씀 {DAY}일차 본편">
+        <img src="https://i.ytimg.com/vi/{MAIN_ID}/maxresdefault.jpg"
+             onerror="this.src='https://i.ytimg.com/vi/{MAIN_ID}/hqdefault.jpg'"
+             alt="{DAY}일차 본편 영상 썸네일" loading="lazy">
+        <button class="play" type="button" aria-label="{DAY}일차 본편 영상 재생">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
         </button>
       </div>
       <div class="feat-links">
-        <a class="btn btn-ghost" href="https://youtu.be/vdklT2UuLL8" target="_blank" rel="noopener">본편 보기</a>
-        <a class="btn btn-ghost" href="https://youtube.com/shorts/oi64X_T4Mss" target="_blank" rel="noopener">쇼츠 보기</a>
+        <a class="btn btn-ghost" href="https://youtu.be/{MAIN_ID}" target="_blank" rel="noopener">본편 보기</a>
+        <a class="btn btn-ghost" href="https://youtube.com/shorts/{SHORT_ID}" target="_blank" rel="noopener">쇼츠 보기</a>
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"너희 염려를 다 주께 맡겨 버리라<br>이는 저가 너희를 권고하심이니라"</p>
-        <p class="dl-note">하루 세 번 — 아침 · 점심 · 잠들기 전에 소리 내어 되뇌어 보세요.</p>
+        <p class="dl-text">"두려워하지 말라 내가 너와 함께 함이니라<br>참으로 나의 의로운 오른손으로 너를 붙들리라"</p>
+        <p class="dl-note">두려움이 가시는 날을 기다리지 말고, 두려운 그 자리에서 손을 잡아 달라고 기도해 보세요.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">잠 못 드는 걱정은 사라지지 않습니다. 다만 그 걱정을 어디에 두느냐가 밤의 모양을 바꿉니다.
-      '염려'는 마음이 여러 갈래로 찢어지는 상태, '맡긴다'는 내가 들 수 없는 짐을 들 수 있는 분께 통째로 옮겨 드리는 일입니다.
-      이 말씀은 "걱정하지 마라"가 아니라 "걱정을 혼자 들고 있지 마라"입니다.</p>
+      <p class="feat-desc">두려움은 상황의 크기만큼이 아니라 혼자라는 느낌만큼 커집니다.
+      '두려워하지 말라'는 막연한 격려가 아니라 근거가 있는 명령이고, 그 근거는 '내가 너와 함께 함이니라'입니다.
+      '붙들리라'는 지켜보는 정도가 아니라 손을 잡아 일으켜 세우신다는 뜻입니다.
+      그래서 이 말씀은 "두려움이 없어질 때까지 기다리라"가 아니라 "두려운 그 자리에서 내 손을 잡아 달라"는 기도로 우리를 초대합니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
@@ -178,7 +186,7 @@ HTML = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TreeBytheStream — 매일의 말씀과 찬양 아카이브</title>
-<meta name="description" content="주기도문과 말씀 388일, 그리고 성경 구절에서 시작한 찬양들. TreeBytheStream의 개인 신앙 아카이브.">
+<meta name="description" content="주기도문과 말씀 {DAY}일, 그리고 성경 구절에서 시작한 찬양들. TreeBytheStream의 개인 신앙 아카이브.">
 <meta property="og:title" content="TreeBytheStream — 매일의 말씀과 찬양 아카이브">
 <meta property="og:description" content="시냇가에 심은 나무가 철을 따라 열매를 맺습니다. 매일의 말씀과 노래를 한자리에 모았습니다.">
 <meta property="og:type" content="website">
@@ -220,7 +228,7 @@ HTML = f"""<!DOCTYPE html>
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span>하루 한 편, 388일째</p>
+        <p class="eyebrow"><span class="dot"></span>하루 한 편, {DAY}일째</p>
         <h1>매일의 말씀과 찬양을<br>쌓아가는 아카이브</h1>
         <p class="hero-lead">주기도문으로 하루를 열고, 그날의 말씀을 읽고, 그 말씀에서 노래를 만듭니다.
         흩어져 있던 영상과 곡을 한자리에 모아 두었습니다.</p>
@@ -230,7 +238,7 @@ HTML = f"""<!DOCTYPE html>
         </div>
       </div>
       <dl class="stats">
-        <div><dt>말씀 영상</dt><dd>388<small>일</small></dd></div>
+        <div><dt>말씀 영상</dt><dd>{DAY}<small>일</small></dd></div>
         <div><dt>찬양</dt><dd>{songs_count}<small>곡</small></dd></div>
         <div><dt>발매 예정</dt><dd>{soon_count}<small>곡</small></dd></div>
       </dl>
