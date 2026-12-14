@@ -11,6 +11,23 @@
 - 제목 명조(Noto Serif KR), 본문 고딕(Noto Sans KR)
 - PC·모바일 반응형, 검색·분류 필터, 접기/펼치기, 클릭 시에만 유튜브 임베드
 
+## ★ 작업 위치와 배포 규칙 (2026-12-15 추가)
+
+- 아카이브는 **`work/treebythestream-archive/` 한 곳에서만** 고칩니다. 다른 경로에 복사본을 만들어 작업하지 마세요.
+  (2026-12-14에는 `/workspace/tmp/archive-repo` 사본에서 성탄곡 2곡과 「하늘 아버지」 유튜브 링크를 올렸고,
+  12-15에 이 폴더의 오래된 파일로 빌드·강제 푸시하면서 그 작업이 사이트에서 사라졌습니다. 그 사본은 정리했습니다.)
+- **수정 전에 항상 원격 최신 상태를 먼저 확인합니다.**
+  ```bash
+  git fetch origin main
+  git log --oneline HEAD..FETCH_HEAD   # 원격에만 있는 커밋 확인
+  git pull --ff-only origin main       # 있으면 먼저 받는다
+  ```
+- `deploy.sh`는 **force push를 쓰지 않습니다.** 원격에 로컬에 없는 커밋이 있거나 히스토리가 갈라져 있으면
+  덮어쓰지 않고 경고와 함께 멈춥니다. 그때는 위 명령으로 원격 작업을 먼저 살린 뒤 다시 배포하세요.
+- 배포 후에는 브라우저로 `https://kimnamu-bystream.github.io/?v=날짜` (캐시 무시 주소)를 열어
+  「오늘의 말씀」 카드와 찬양 카드(특히 「하늘 아버지」의 유튜브 바로 듣기)가 실제로 보이는지 확인합니다.
+- `data/qt-*.json`(심화 QT)은 공개 저장소에 올리지 않습니다(`.gitignore` 유지).
+
 ## 폴더 구성
 
 ```
@@ -21,10 +38,10 @@ treebythestream-archive/
 │   ├── style.css         디자인 (색·타이포·레이아웃)
 │   └── app.js            분류 필터 · 검색 · 영상 재생
 ├── data/
-│   ├── word-389.json     오늘의 말씀 389일차 대본 (work/scripts/389.json 사본)
-│   ├── word-388.json     지난 말씀 388일차 대본 (보관용)
+│   ├── word-390.json     오늘의 말씀 390일차 대본 (work/scripts/390.json 사본)
+│   ├── word-389.json     지난 말씀 389일차 대본 (보관용)
 │   ├── songs.json        찬양·프로젝트 카드 목록 (곡명·구절·가사·발매 상태)
-│   └── words.json        유튜브 채널 정보 + 지난 말씀 14편
+│   └── words.json        유튜브 채널 정보 + 지난 말씀 15편
 ├── build.py              data/*.json → index.html 생성기
 ├── deploy.sh             GitHub Pages 배포 (저장소가 준비된 뒤)
 └── preview/              검증용 스크린샷
@@ -42,7 +59,7 @@ python3 -m http.server 8807
 
 ## 내용 갱신
 
-1. 오늘의 말씀을 바꿀 때: `data/word-389.json`을 새 일차 대본(예: `work/scripts/390.json`)으로 교체하고, `build.py`의 `DAY`·`DATE`·`MAIN_ID`·`SHORT_ID`와 본문 구절(`verse`)·소개 문단(`feat-desc`)을 함께 고칩니다. (QT 자료는 이 폴더에 넣지 않습니다.)
+1. 오늘의 말씀을 바꿀 때: `data/word-390.json`을 새 일차 대본(예: `work/scripts/391.json`)으로 교체하고, `build.py`의 `DAY`·`DATE`·`MAIN_ID`·`SHORT_ID`와 본문 구절(`verse`)·소개 문단(`feat-desc`)을 함께 고칩니다. (QT 자료는 이 폴더에 넣지 않습니다.)
    내려온 편은 `data/words.json`의 `recent` 맨 앞에 한 줄로 넣습니다.
 2. 곡을 추가할 때: `data/songs.json`의 `items`에 카드를 하나 더 넣습니다.
    `status`는 `released`(배포 완료) / `soon`(발매 예정) / `plan`(준비 중).
@@ -81,12 +98,14 @@ python3 -m http.server 8807
 권한을 건드리지 않고 올리는 방법도 있습니다. 저장소 화면에서 **Add file → Upload files**로
 `index.html`, `assets/`, `data/`를 끌어다 놓고 Commit → Settings → Pages에서 같은 설정을 하면 됩니다.
 
-## 확인한 출처 (2026-12-14 갱신)
+## 확인한 출처 (2026-12-15 갱신)
 
+- 390일차 본편 `https://youtu.be/9f-L1GwTNsY`, 쇼츠 `https://youtube.com/shorts/Ck9I2lp7t-Q` — YouTube oEmbed로 제목(`주기도문과 말씀 390일차 | 마음이 흔들릴 때, 무엇이 나를 지킬까? · 이사야 26:3`)·채널(`@Sunlit_namu`) 확인
+- 「하늘 아버지」 유튜브 영상 `https://youtu.be/Jl_Vf9D-E2c` — 카드 안 임베드 + '유튜브에서 듣기' 링크 (2026-12-14 반영분, 12-15 복구 확인)
 - 389일차 본편 `https://youtu.be/-eIHfk64WcM`, 쇼츠 `https://youtube.com/shorts/Xg8zPmQDx_s` — YouTube oEmbed로 제목(`주기도문과 말씀 389일차 | 두려운 밤, 누가 내 손을 잡아 줄까? · 이사야 41:10`)·채널(`@Sunlit_namu`) 확인
-- 지난 말씀 375~387일차 13편 — 채널 RSS(`UCbrhdv_Z3i4EehH6fVdjmnQ`)에서 제목·영상 ID·게시일 확인
+- 지난 말씀 375~389일차 15편 — 채널 RSS(`UCbrhdv_Z3i4EehH6fVdjmnQ`)에서 제목·영상 ID·게시일 확인
 - 곡 정보·발매 상태·가사 — `documents/`의 릴리즈 메타데이터와 2026-12-10~12 대화 기록에서 확인한 값
-- 성경 본문 — 개역한글판, 389일차 본문은 대본 원문 그대로
+- 성경 본문 — 개역한글판, 390일차 본문(이사야 26:3)은 개역한글판 표기 그대로
 
 ## 아직 정하지 않은 것
 
