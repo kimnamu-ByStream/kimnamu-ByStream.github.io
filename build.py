@@ -44,7 +44,7 @@ def render_script(sections):
         out.append("</div></section>")
     return "\n".join(out)
 
-BOOKS = ["시편", "이사야", "히브리서", "고린도후서", "여호수아", "잠언", "마태복음", "베드로전서", "요한계시록"]
+BOOKS = ["시편", "이사야", "히브리서", "고린도후서", "여호수아", "잠언", "마태복음", "누가복음", "베드로전서", "요한계시록"]
 BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
@@ -124,6 +124,58 @@ def lyric_html(lines):
             f'<div class="fold-body lyric-body">{"".join(parts)}</div></details>')
 
 
+def audio_html(s):
+    """카드 안에서 바로 재생하는 플레이어. songs.json에 "audio" 경로가 있을 때만."""
+    src = s.get("audio")
+    if not src:
+        return ""
+    t = esc(s["title"])
+    dur = esc(s["length"]) if s["length"] else "0:00"
+    return f"""
+  <div class="song-audio" data-audio>
+    <audio preload="metadata" src="{src}"></audio>
+    <button class="audio-toggle" type="button" data-play aria-label="{t} 재생" aria-pressed="false">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 5h3.4v14H7.5zM13.1 5h3.4v14h-3.4z"/></svg>
+    </button>
+    <div class="audio-track">
+      <input class="audio-seek" type="range" min="0" max="100" step="0.1" value="0"
+             aria-label="{t} 재생 위치">
+      <p class="audio-time"><span data-cur>0:00</span><span class="audio-sep">/</span><span data-dur>{dur}</span></p>
+    </div>
+  </div>"""
+
+
+def youtube_id(url):
+    import re
+    m = re.search(r"(?:youtu\.be/|/shorts/|/embed/|[?&]v=)([A-Za-z0-9_-]{11})", url or "")
+    return m.group(1) if m else ""
+
+
+def youtube_html(s):
+    """카드에서 유튜브 영상을 바로 재생. songs.json에 "youtube" URL이 있을 때만."""
+    url = s.get("youtube")
+    if not url:
+        return ""
+    t = esc(s["title"])
+    vid = youtube_id(url)
+    link = (f'<p class="song-listen-link"><a class=&quot;song-link&quot; href="{esc(url)}" '
+            f'target="_blank" rel="noopener">유튜브에서 듣기 <span aria-hidden="true">↗</span></a></p>')
+    link = link.replace("&quot;", '"')
+    if not vid:
+        return f"\n  {link}"
+    return f"""
+  <div class="song-video">
+    <div class="video" data-yt="{vid}" data-title="{t} 유튜브 영상">
+      <img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{t} 유튜브 영상 썸네일" loading="lazy">
+      <button class="play" type="button" aria-label="{t} 유튜브 영상 재생">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+      </button>
+    </div>
+    {link}
+  </div>"""
+
+
 def book_of(s):
     for b in BOOKS:
         if b in s["tags"]:
@@ -150,6 +202,7 @@ for s in songs["items"]:
   <h3 class="song-title">{esc(s['title'])}</h3>
   <p class="song-en">{esc(s['en'])}</p>
   <p class="song-mood">{esc(s['mood'])}</p>
+  {youtube_html(s) or audio_html(s)}
   <div class="song-scrip"><span>{esc(s['scriptureText'])}</span></div>
   <p class="song-med">{esc(s['meditation'])}</p>
   {lyric_html(s['lyrics'])}

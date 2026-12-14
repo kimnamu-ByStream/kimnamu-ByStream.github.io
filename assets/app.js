@@ -124,5 +124,65 @@
     box.setAttribute("role", "button");
   });
 
+  // 카드 안 오디오: 재생/정지 · 진행 바 · 시간 (한 번에 한 곡만)
+  var players = Array.prototype.slice.call(document.querySelectorAll("[data-audio]"));
+
+  function fmtTime(t) {
+    if (!isFinite(t) || t < 0) return "0:00";
+    var m = Math.floor(t / 60);
+    var s = Math.floor(t % 60);
+    return m + ":" + (s < 10 ? "0" : "") + s;
+  }
+
+  players.forEach(function (wrap) {
+    var audio = wrap.querySelector("audio");
+    var btn = wrap.querySelector("[data-play]");
+    var seek = wrap.querySelector(".audio-seek");
+    var cur = wrap.querySelector("[data-cur]");
+    var dur = wrap.querySelector("[data-dur]");
+    if (!audio || !btn) return;
+
+    btn.addEventListener("click", function () {
+      if (audio.paused) {
+        players.forEach(function (other) {
+          var o = other.querySelector("audio");
+          if (o && o !== audio) o.pause();
+        });
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      } else {
+        audio.pause();
+      }
+    });
+
+    audio.addEventListener("play", function () {
+      wrap.classList.add("is-playing");
+      btn.setAttribute("aria-pressed", "true");
+      btn.setAttribute("aria-label", btn.getAttribute("aria-label").replace(/재생$/, "일시정지"));
+    });
+    audio.addEventListener("pause", function () {
+      wrap.classList.remove("is-playing");
+      btn.setAttribute("aria-pressed", "false");
+      btn.setAttribute("aria-label", btn.getAttribute("aria-label").replace(/일시정지$/, "재생"));
+    });
+    audio.addEventListener("loadedmetadata", function () {
+      if (dur && isFinite(audio.duration)) dur.textContent = fmtTime(audio.duration);
+    });
+    audio.addEventListener("timeupdate", function () {
+      if (cur) cur.textContent = fmtTime(audio.currentTime);
+      if (seek && audio.duration) seek.value = (audio.currentTime / audio.duration) * 100;
+    });
+    audio.addEventListener("ended", function () {
+      audio.currentTime = 0;
+      if (seek) seek.value = 0;
+      if (cur) cur.textContent = "0:00";
+    });
+    if (seek) {
+      seek.addEventListener("input", function () {
+        if (audio.duration) audio.currentTime = (seek.value / 100) * audio.duration;
+      });
+    }
+  });
+
   apply();
 })();
