@@ -3,7 +3,7 @@
 """
 TreeBytheStream 아카이브 — 정적 index.html 생성기
 사용: python3 build.py
-입력: data/word-389.json (오늘의 말씀 대본),
+입력: data/word-390.json (오늘의 말씀 대본),
       data/songs.json (찬양 목록), data/words.json (지난 말씀 목록)
 출력: index.html
 
@@ -19,7 +19,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-389.json")
+word = load("word-390.json")
 songs = load("songs.json")
 words = load("words.json")
 
@@ -49,15 +49,14 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("두려워하지 말라 내가 너와 함께 함이니라<br>"
-         "놀라지 말라 나는 네 하나님이 됨이니라<br>"
-         "내가 너를 굳세게 하리라 참으로 너를 도와 주리라<br>"
-         "참으로 나의 의로운 오른손으로 너를 붙들리라")
+verse = ("주께서 심지가 견고한 자를<br>"
+         "평강에 평강으로 지키시리니<br>"
+         "이는 그가 주를 의뢰함이니이다")
 featured_tags = "이사야"
-DAY = 389
-DATE = "2026-12-14"
-MAIN_ID = "-eIHfk64WcM"
-SHORT_ID = "Xg8zPmQDx_s"
+DAY = 390
+DATE = "2026-12-15"
+MAIN_ID = "9f-L1GwTNsY"
+SHORT_ID = "Ck9I2lp7t-Q"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -87,16 +86,16 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"두려워하지 말라 내가 너와 함께 함이니라<br>참으로 나의 의로운 오른손으로 너를 붙들리라"</p>
-        <p class="dl-note">두려움이 가시는 날을 기다리지 말고, 두려운 그 자리에서 손을 잡아 달라고 기도해 보세요.</p>
+        <p class="dl-text">"주께서 심지가 견고한 자를<br>평강에 평강으로 지키시리니"</p>
+        <p class="dl-note">마음이 흔들리지 않기를 기다리지 말고, 흔들리는 마음을 주께 맡겨 두고 기도해 보세요.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">두려움은 상황의 크기만큼이 아니라 혼자라는 느낌만큼 커집니다.
-      '두려워하지 말라'는 막연한 격려가 아니라 근거가 있는 명령이고, 그 근거는 '내가 너와 함께 함이니라'입니다.
-      '붙들리라'는 지켜보는 정도가 아니라 손을 잡아 일으켜 세우신다는 뜻입니다.
-      그래서 이 말씀은 "두려움이 없어질 때까지 기다리라"가 아니라 "두려운 그 자리에서 내 손을 잡아 달라"는 기도로 우리를 초대합니다.</p>
+      <p class="feat-desc">'심지가 견고한 자'는 의지가 강한 사람이 아니라, 마음이 하나님께 붙들려 있는 사람입니다.
+      '평강에 평강'은 같은 말을 겹쳐 강조한 히브리어 표현입니다.
+      흔들리지 않아서 평강을 얻는 것이 아니라, 주를 의뢰할 때 하나님이 겹겹이 지켜 주신다는 뜻입니다.
+      그래서 이 말씀은 마음이 흔들리지 않기를 요구하는 말씀이 아니라, 흔들리는 마음을 어디에 두느냐를 묻는 말씀입니다.</p>
 
       <div class="feat-actions">
         <details class="fold">

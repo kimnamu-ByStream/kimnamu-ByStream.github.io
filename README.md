@@ -20,10 +20,11 @@ treebythestream-archive/
 │   ├── style.css         디자인 (색·타이포·레이아웃)
 │   └── app.js            분류 필터 · 검색 · 영상 재생
 ├── data/
-│   ├── word-389.json     오늘의 말씀 389일차 대본 (work/scripts/389.json 사본)
+│   ├── word-390.json     오늘의 말씀 390일차 대본 (work/scripts/390.json 사본)
+│   ├── word-389.json     지난 말씀 389일차 대본 (보관용)
 │   ├── word-388.json     지난 말씀 388일차 대본 (보관용)
 │   ├── songs.json        찬양·프로젝트 카드 목록 (곡명·구절·가사·발매 상태)
-│   └── words.json        유튜브 채널 정보 + 지난 말씀 14편
+│   └── words.json        유튜브 채널 정보 + 지난 말씀 15편
 ├── build.py              data/*.json → index.html 생성기
 ├── deploy.sh             GitHub Pages 배포 (저장소가 준비된 뒤)
 └── preview/              검증용 스크린샷
@@ -41,7 +42,7 @@ python3 -m http.server 8807
 
 ## 내용 갱신
 
-1. 오늘의 말씀을 바꿀 때: `data/word-389.json`을 새 일차 대본(예: `work/scripts/390.json`)으로 교체하고, `build.py`의 `DAY`·`DATE`·`MAIN_ID`·`SHORT_ID`와 본문 구절(`verse`)·소개 문단(`feat-desc`)을 함께 고칩니다. (QT 자료는 이 폴더에 넣지 않습니다.)
+1. 오늘의 말씀을 바꿀 때: `data/word-390.json`을 새 일차 대본(예: `work/scripts/391.json`)으로 교체하고, `build.py`의 `DAY`·`DATE`·`MAIN_ID`·`SHORT_ID`와 본문 구절(`verse`)·소개 문단(`feat-desc`)을 함께 고칩니다. (QT 자료는 이 폴더에 넣지 않습니다.)
    내려온 편은 `data/words.json`의 `recent` 맨 앞에 한 줄로 넣습니다.
 2. 곡을 추가할 때: `data/songs.json`의 `items`에 카드를 하나 더 넣습니다.
    `status`는 `released`(배포 완료) / `soon`(발매 예정) / `plan`(준비 중).
@@ -64,10 +65,11 @@ python3 -m http.server 8807
 
 ## 확인한 출처 (2026-12-14 갱신)
 
-- 389일차 본편 `https://youtu.be/-eIHfk64WcM`, 쇼츠 `https://youtube.com/shorts/Xg8zPmQDx_s` — YouTube oEmbed로 제목(`주기도문과 말씀 389일차 | 두려운 밤, 누가 내 손을 잡아 줄까? · 이사야 41:10`)·채널(`@Sunlit_namu`) 확인
-- 지난 말씀 375~387일차 13편 — 채널 RSS(`UCbrhdv_Z3i4EehH6fVdjmnQ`)에서 제목·영상 ID·게시일 확인
+- 390일차 본편 `https://youtu.be/9f-L1GwTNsY`, 쇼츠 `https://youtube.com/shorts/Ck9I2lp7t-Q` — YouTube oEmbed로 제목(`주기도문과 말씀 390일차 | 마음이 흔들릴 때, 무엇이 나를 지킬까? · 이사야 26:3`)·채널(`@Sunlit_namu`) 확인
+- 389일차 본편 `https://youtu.be/-eIHfk64WcM`, 쇼츠 `https://youtube.com/shorts/Xg8zPmQDx_s` — 지난 말씀 카드에 반영
+- 지난 말씀 375~389일차 15편 — 채널 RSS(`UCbrhdv_Z3i4EehH6fVdjmnQ`)에서 제목·영상 ID·게시일 확인
 - 곡 정보·발매 상태·가사 — `documents/`의 릴리즈 메타데이터와 2026-12-10~12 대화 기록에서 확인한 값
-- 성경 본문 — 개역한글판, 389일차 본문은 대본 원문 그대로
+- 성경 본문 — 개역한글판, 390일차 본문(이사야 26:3)은 개역한글판 표기 그대로
 
 ## 아직 정하지 않은 것
 
