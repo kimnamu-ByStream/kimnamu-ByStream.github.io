@@ -3,7 +3,7 @@
 """
 TreeBytheStream 아카이브 — 정적 index.html 생성기
 사용: python3 build.py
-입력: data/word-390.json (오늘의 말씀 대본),
+입력: data/word-391.json (오늘의 말씀 대본),
       data/songs.json (찬양 목록), data/words.json (지난 말씀 목록)
 출력: index.html
 
@@ -19,7 +19,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-390.json")
+word = load("word-391.json")
 songs = load("songs.json")
 words = load("words.json")
 
@@ -49,14 +49,14 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("주께서 심지가 견고한 자를<br>"
-         "평강에 평강으로 지키시리니<br>"
-         "이는 그가 주를 의뢰함이니이다")
-featured_tags = "이사야"
-DAY = 390
-DATE = "2026-12-15"
-MAIN_ID = "9f-L1GwTNsY"
-SHORT_ID = "Ck9I2lp7t-Q"
+verse = ("나의 영혼이 잠잠히 하나님만 바람이여<br>"
+         "나의 구원이 그에게서 나는도다<br>"
+         "내가 크게 요동치 아니하리로다")
+featured_tags = "시편"
+DAY = 391
+DATE = "2026-12-16"
+MAIN_ID = "h4gGITU_BRM"
+SHORT_ID = "LcWMScq7Yv4"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -86,16 +86,16 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"주께서 심지가 견고한 자를<br>평강에 평강으로 지키시리니"</p>
-        <p class="dl-note">마음이 흔들리지 않기를 기다리지 말고, 흔들리는 마음을 주께 맡겨 두고 기도해 보세요.</p>
+        <p class="dl-text">"나의 영혼이 잠잠히 하나님만 바람이여<br>나의 구원이 그에게서 나는도다"</p>
+        <p class="dl-note">기다림이 길어질수록 기다릴 대상을 좁혀 보세요. 하나님 한 분만 바라볼 때 마음이 잠잠해집니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">'심지가 견고한 자'는 의지가 강한 사람이 아니라, 마음이 하나님께 붙들려 있는 사람입니다.
-      '평강에 평강'은 같은 말을 겹쳐 강조한 히브리어 표현입니다.
-      흔들리지 않아서 평강을 얻는 것이 아니라, 주를 의뢰할 때 하나님이 겹겹이 지켜 주신다는 뜻입니다.
-      그래서 이 말씀은 마음이 흔들리지 않기를 요구하는 말씀이 아니라, 흔들리는 마음을 어디에 두느냐를 묻는 말씀입니다.</p>
+      <p class="feat-desc">'잠잠히'는 히브리어로 침묵과 고요를 뜻하는 말이고, '바람이여'는 조용히 기다린다는 뜻입니다.
+      곧 마음이 아무 말도 하지 않고 하나님만 바라보는 상태입니다. '반석'과 '산성'은 흔들리지 않는 자리, 지켜 주는 자리입니다.
+      요동치 아니함은 내가 강해서가 아니라 서 있는 자리가 반석이기 때문에 옵니다.
+      그래서 이 말씀은 감정을 눌러 참으라는 말이 아니라, 기다릴 자리를 하나님으로 정하라는 초대입니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
