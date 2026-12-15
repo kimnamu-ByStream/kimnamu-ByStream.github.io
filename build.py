@@ -162,16 +162,30 @@ def youtube_html(s):
     link = (f'<p class="song-listen-link"><a class=&quot;song-link&quot; href="{esc(url)}" '
             f'target="_blank" rel="noopener">유튜브에서 듣기 <span aria-hidden="true">↗</span></a></p>')
     link = link.replace("&quot;", '"')
-    if not vid:
+    # songs.json에 "image"(세로 대표 이미지)가 있으면 그 이미지를 포스터로 쓰고 9:16 비율로 세운다.
+    poster = s.get("image")
+    if not vid and not poster:
         return f"\n  {link}"
-    return f"""
-  <div class="song-video">
-    <div class="video" data-yt="{vid}" data-title="{t} 유튜브 영상">
-      <img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{t} 유튜브 영상 썸네일" loading="lazy">
+    if poster:
+        cls = "song-video is-portrait"
+        src = poster
+        alt = f"{t} 뮤직비디오 대표 이미지"
+    else:
+        cls = "song-video"
+        src = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+        alt = f"{t} 유튜브 영상 썸네일"
+    if vid:
+        box = f"""<div class="video" data-yt="{vid}" data-title="{t} 유튜브 영상">
+      <img src="{esc(src)}" alt="{alt}" loading="lazy">
       <button class="play" type="button" aria-label="{t} 유튜브 영상 재생">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
       </button>
-    </div>
+    </div>"""
+    else:
+        box = f'<img src="{esc(src)}" alt="{alt}" loading="lazy">'
+    return f"""
+  <div class="{cls}">
+    {box}
     {link}
   </div>"""
 

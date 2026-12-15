@@ -422,6 +422,9 @@ button { font: inherit; color: inherit; }
 .song-audio.is-playing { border-color: rgba(30, 77, 59, 0.3); background: rgba(30, 77, 59, 0.075); }
 .song-video { margin: 0 0 16px; }
 .song-video .video { border-radius: 10px; }
+.song-video.is-portrait .video { aspect-ratio: 9 / 16; width: 100%; max-width: 248px; margin: 0 auto; border-radius: 12px; }
+.song-video.is-portrait .play { width: 58px; height: 58px; }
+.song-video.is-portrait .play svg { width: 22px; height: 22px; }
 .song-listen-link { margin: 8px 0 0; text-align: right; }
 .song-listen-link .song-link { font-size: 0.76rem; }
 

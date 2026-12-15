@@ -361,7 +361,7 @@
         "구주"
       ],
       "status": "soon",
-      "statusLabel": "2026-12-24 발매 예정",
+      "statusLabel": "2026.12.24 발매 예정",
       "statusDetail": "디토 뮤직 · 릴리즈 7088633 · 주문 #5174191 · Processing",
       "length": "2:44",
       "model": "V6",
@@ -382,7 +382,9 @@
           "오늘 다윗의 동네에\n너희를 위하여\n구주가 나셨으니\n곧 그리스도 주시니라\n놓지 마 놓지 마\n날아올라 하늘 위로"
         ]
       ],
-      "suno": "https://suno.com/song/1ee92b69-741a-4ac3-bd69-0597e6bc0b6c"
+      "suno": "https://suno.com/song/1ee92b69-741a-4ac3-bd69-0597e6bc0b6c",
+      "youtube": "https://youtu.be/nQ2NiFTd02A",
+      "image": "assets/img/today-savior-teaser.jpg"
     },
     {
       "id": "ring-ring-joy",
