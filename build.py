@@ -4,7 +4,8 @@
 TreeBytheStream 아카이브 — 정적 index.html 생성기
 사용: python3 build.py
 입력: data/word-391.json (오늘의 말씀 대본),
-      data/songs.json (찬양 목록), data/words.json (지난 말씀 목록)
+      data/songs.json (찬양 목록), data/words.json (지난 말씀 목록),
+      data/webtoons.json (묵상 웹툰 목록)
 출력: index.html
 
 공개 범위: 유튜브 본편 영상(+쇼츠)과 TreeBytheStream 찬양만 담습니다.
@@ -22,6 +23,7 @@ load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 word = load("word-391.json")
 songs = load("songs.json")
 words = load("words.json")
+webtoons = load("webtoons.json")
 
 YEAR = "2026"
 
@@ -243,6 +245,61 @@ for v in words["recent"]:
   </span>
 </a>""")
 
+# ---------- 묵상 웹툰 ----------
+def webtoon_card(w):
+    """그림 한 장을 원본 비율 그대로 보여 주고, 누르면 원본 크기로 열린다."""
+    img = esc(w["image"])
+    t = esc(w["title"])
+    alt = esc(w.get("alt") or f"{w['title']} 웹툰")
+    wpx = w.get("width")
+    hpx = w.get("height")
+    size_attr = f' width="{wpx}" height="{hpx}"' if wpx and hpx else ""
+    kind = esc(w.get("kind") or "")
+    date_label = esc(w.get("dateLabel") or w.get("date") or "")
+    lead = esc(w.get("lead") or "")
+
+    panels = w.get("panels") or []
+    panel_html = ""
+    if panels:
+        rows = "".join(
+            f'<li><span class="wt-no">{esc(p["no"])}</span>'
+            f'<span class="wt-text">{p["text"].replace(chr(10), "<br>")}</span></li>'
+            for p in panels)
+        panel_html = (f'<details class="fold fold-webtoon"><summary><span>네 컷 대사</span>'
+                      f'<span class="fold-hint">{len(panels)}컷</span></summary>'
+                      f'<div class="fold-body"><ul class="wt-panels">{rows}</ul></div></details>')
+
+    closing = esc(w.get("closing") or "")
+    closing_html = f'<p class="wt-closing">“{closing}”</p>' if closing else ""
+
+    return f"""
+<article class="card card-webtoon" data-cat="webtoon" data-books="">
+  <header class="wt-head">
+    <p class="eyebrow"><span class="dot"></span>묵상 웹툰{f' · {kind}' if kind else ''}</p>
+    <h3 class="wt-title">{t}</h3>
+    <p class="wt-sub">{esc(w.get('subtitle') or '')} <span class="sep">·</span> {date_label}</p>
+  </header>
+
+  <a class="wt-frame" href="{img}" target="_blank" rel="noopener"
+     aria-label="{t} 웹툰 원본 크기로 열기">
+    <img src="{img}" alt="{alt}"{size_attr} loading="lazy" decoding="async">
+    <span class="wt-zoom" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg>
+      원본 크기로 보기
+    </span>
+  </a>
+
+  <div class="wt-body">
+    {f'<p class="wt-lead">{lead}</p>' if lead else ''}
+    {closing_html}
+    {panel_html}
+  </div>
+</article>"""
+
+
+webtoon_cards = "".join(webtoon_card(w) for w in webtoons["items"])
+webtoon_count = len(webtoons["items"])
+
 songs_count = len([s for s in songs["items"] if s["status"] != "plan"])
 soon_count = len([s for s in songs["items"] if s["status"] == "soon"])
 
@@ -283,6 +340,7 @@ HTML = f"""<!DOCTYPE html>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#today">오늘의 말씀</a>
       <a href="#praise">찬양</a>
+      <a href="#webtoon">웹툰</a>
       <a href="#past">지난 말씀</a>
       <a class="nav-yt" href="https://www.youtube.com/@Sunlit_namu" target="_blank" rel="noopener">YouTube ↗</a>
     </nav>
@@ -301,6 +359,7 @@ HTML = f"""<!DOCTYPE html>
         <div class="hero-actions">
           <a class="btn btn-solid" href="#today">오늘의 말씀 보기</a>
           <a class="btn btn-ghost" href="#praise">찬양 {songs_count}곡 둘러보기</a>
+          <a class="btn btn-ghost" href="#webtoon">묵상 웹툰 {webtoon_count}편 보기</a>
         </div>
       </div>
       <dl class="stats">
@@ -318,6 +377,7 @@ HTML = f"""<!DOCTYPE html>
         <button class="chip is-active" data-cat="all" type="button" aria-pressed="true">전체</button>
         <button class="chip" data-cat="word" type="button">오늘의 말씀</button>
         <button class="chip" data-cat="praise" type="button">찬양 · 가사묵상</button>
+        <button class="chip" data-cat="webtoon" type="button">묵상 웹툰</button>
         <button class="chip" data-cat="project" type="button">프로젝트</button>
       </div>
       <label class="search">
@@ -352,6 +412,17 @@ HTML = f"""<!DOCTYPE html>
     </header>
     <div class="grid song-grid">
     {''.join(cards)}
+    </div>
+  </section>
+
+  <section class="wrap section" id="webtoon" data-section="webtoon">
+    <header class="section-head">
+      <h2 class="section-title">묵상 웹툰</h2>
+      <p class="section-desc">말씀 앞에서 붙잡은 마음을 네 컷에 담았습니다. 그림을 누르면 원본 크기로 열려,
+      한 컷씩 크게 읽을 수 있습니다.</p>
+    </header>
+    <div class="wt-list">
+    {webtoon_cards}
     </div>
   </section>
 
