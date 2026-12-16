@@ -35,12 +35,14 @@ treebythestream-archive/
 ├── index.html            ← build.py가 만든 결과물 (이 파일을 열면 사이트가 뜹니다)
 ├── assets/
 │   ├── audio/             카드에서 바로 재생하는 곡 음원 (128kbps MP3)
+│   ├── img/               카드·웹툰 그림 (예: webtoon-*.png)
 │   ├── style.css         디자인 (색·타이포·레이아웃)
 │   └── app.js            분류 필터 · 검색 · 영상 재생
 ├── data/
 │   ├── word-390.json     오늘의 말씀 390일차 대본 (work/scripts/390.json 사본)
 │   ├── word-389.json     지난 말씀 389일차 대본 (보관용)
 │   ├── songs.json        찬양·프로젝트 카드 목록 (곡명·구절·가사·발매 상태)
+│   ├── webtoons.json     묵상 웹툰 목록 (제목·부제·그림 경로·네 컷 대사)
 │   └── words.json        유튜브 채널 정보 + 지난 말씀 15편
 ├── build.py              data/*.json → index.html 생성기
 ├── deploy.sh             GitHub Pages 배포 (저장소가 준비된 뒤)
@@ -67,7 +69,10 @@ python3 -m http.server 8807
    선택 필드 `youtube`(예: `https://youtu.be/xxxxxxxxxxx`)를 넣으면 카드에서 유튜브를 바로 재생합니다.
    두 필드가 다 있으면 `youtube`가 이기고 하나만 보입니다.
 3. 지난 말씀은 `data/words.json`의 `recent`에 한 줄 추가합니다.
-4. 고친 뒤 `python3 build.py`를 실행하면 `index.html`이 다시 만들어집니다.
+4. 웹툰을 추가할 때: 그림을 `assets/img/webtoon-*.png` 로 넣고 `data/webtoons.json`의 `items`에 항목을 하나 더 넣습니다.
+   `image`(경로)·`width`·`height`·`alt`(그림 설명)·`subtitle`·`dateLabel`·`panels`(네 컷 대사)를 채웁니다.
+   그림은 카드 폭에 맞춰 보이고, 누르면 원본 크기로 새 창에 열립니다.
+5. 고친 뒤 `python3 build.py`를 실행하면 `index.html`이 다시 만들어집니다.
 
 ## 새 곡이 디토에 접수되면 (매번 이 순서)
 
