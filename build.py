@@ -3,7 +3,7 @@
 """
 TreeBytheStream 아카이브 — 정적 index.html 생성기
 사용: python3 build.py
-입력: data/word-391.json (오늘의 말씀 대본),
+입력: data/word-392.json (오늘의 말씀 대본),
       data/songs.json (찬양 목록), data/words.json (지난 말씀 목록),
       data/webtoons.json (묵상 웹툰 목록)
 출력: index.html
@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-391.json")
+word = load("word-392.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -51,14 +51,14 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("나의 영혼이 잠잠히 하나님만 바람이여<br>"
-         "나의 구원이 그에게서 나는도다<br>"
-         "내가 크게 요동치 아니하리로다")
-featured_tags = "시편"
-DAY = 391
-DATE = "2026-12-16"
-MAIN_ID = "h4gGITU_BRM"
-SHORT_ID = "LcWMScq7Yv4"
+verse = ("구하라 그러면 너희에게 주실 것이요<br>"
+         "찾으라 그러면 찾을 것이요<br>"
+         "문을 두드리라 그러면 너희에게 열릴 것이니")
+featured_tags = "마태복음"
+DAY = 392
+DATE = "2026-12-17"
+MAIN_ID = "bIB3gD1tAfM"
+SHORT_ID = "a9sranMujAU"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">

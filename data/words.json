@@ -5,8 +5,16 @@
     "url": "https://www.youtube.com/@Sunlit_namu",
     "channelId": "UCbrhdv_Z3i4EehH6fVdjmnQ"
   },
-  "recentChecked": "2026-12-16",
+  "recentChecked": "2026-12-17",
   "recent": [
+    {
+      "day": 391,
+      "title": "조용히 기다리는 마음, 어디서 올까?",
+      "ref": "시편 62:1-2",
+      "id": "h4gGITU_BRM",
+      "date": "2026-12-16",
+      "kind": "본편"
+    },
     {
       "day": 390,
       "title": "마음이 흔들릴 때, 무엇이 나를 지킬까?",
@@ -125,14 +133,6 @@
       "ref": "로마서 12:2",
       "id": "iq-VWSgAIF8",
       "date": "2026-11-17",
-      "kind": "본편"
-    },
-    {
-      "day": 375,
-      "title": "누굴 위한 착한 일?",
-      "ref": "마태복음 5:16",
-      "id": "cSOLdYr8ud4",
-      "date": "2026-11-11",
       "kind": "본편"
     }
   ]
