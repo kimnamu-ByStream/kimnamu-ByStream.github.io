@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-392.json")
+word = load("word-393.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -46,19 +46,19 @@ def render_script(sections):
         out.append("</div></section>")
     return "\n".join(out)
 
-BOOKS = ["시편", "이사야", "히브리서", "고린도후서", "여호수아", "잠언", "마태복음", "누가복음", "베드로전서", "요한계시록"]
+BOOKS = ["시편", "이사야", "히브리서", "고린도후서", "여호수아", "잠언", "마태복음", "누가복음", "요한복음", "베드로전서", "요한계시록"]
 BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("구하라 그러면 너희에게 주실 것이요<br>"
-         "찾으라 그러면 찾을 것이요<br>"
-         "문을 두드리라 그러면 너희에게 열릴 것이니")
-featured_tags = "마태복음"
-DAY = 392
-DATE = "2026-12-17"
-MAIN_ID = "bIB3gD1tAfM"
-SHORT_ID = "a9sranMujAU"
+verse = ("내가 너희에게 주는 것은<br>"
+         "세상이 주는 것 같지 아니하니라<br>"
+         "너희는 마음에 근심도 말고 두려워하지도 말라")
+featured_tags = "요한복음"
+DAY = 393
+DATE = "2026-12-18"
+MAIN_ID = "5Z_-UOwtbZQ"
+SHORT_ID = "iEKN0eV5B3Q"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -88,15 +88,15 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"구하라 그러면 너희에게 주실 것이요<br>찾으라 그러면 찾을 것이요"</p>
-        <p class="dl-note">아직 열리지 않았다고 거절은 아닙니다. 문 앞에 서서 기다리는 것도 기도입니다.</p>
+        <p class="dl-text">"평안을 너희에게 끼치노니<br>곧 나의 평안을 너희에게 주노라"</p>
+        <p class="dl-note">세상이 주는 평안은 조건이 흔들리면 함께 사라집니다. 예수님이 주시는 평안은 상황이 아니라 관계에서 옵니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">구하고, 찾고, 문을 두드리는 세 동사는 같은 말을 세 번 반복한 것이 아니라 점점 가까이 나아가는 걸음입니다.
-      '열릴 것이니'는 내가 여는 것이 아니라 누군가가 열어 주신다는 뜻입니다. 응답은 내가 적어 낸 그대로가 아니라,
-      아버지가 좋은 것으로 채워 주시는 것입니다. 그래서 아직 조용하다는 것은 거절이 아니라, 문 앞에 서 있는 시간일 수 있습니다.</p>
+      <p class="feat-desc">'끼치노니'는 유산을 남긴다는 뜻입니다. 세상이 주는 평안은 조건이 갖춰질 때 옵니다. 일이 잘되고, 사람이 알아주고, 몸이 건강할 때 말입니다.
+      그래서 조건이 흔들리면 그 평안도 같이 사라집니다. 그런데 예수님이 주시는 평안은 상황이 아니라 관계에서 옵니다.
+      함께 계신 아버지가 계시기 때문에 오는 평안입니다. 근심하지 말라는 것은 감정을 없애라는 말이 아니라, 근심이 있는 자리에 다른 것을 두라는 말입니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
