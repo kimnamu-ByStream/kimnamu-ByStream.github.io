@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-393.json")
+word = load("word-394.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -46,19 +46,19 @@ def render_script(sections):
         out.append("</div></section>")
     return "\n".join(out)
 
-BOOKS = ["시편", "이사야", "히브리서", "고린도후서", "여호수아", "잠언", "마태복음", "누가복음", "요한복음", "베드로전서", "요한계시록"]
+BOOKS = ["시편", "이사야", "히브리서", "고린도후서", "여호수아", "잠언", "마태복음", "누가복음", "요한복음", "로마서", "베드로전서", "요한계시록"]
 BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("내가 너희에게 주는 것은<br>"
-         "세상이 주는 것 같지 아니하니라<br>"
-         "너희는 마음에 근심도 말고 두려워하지도 말라")
-featured_tags = "요한복음"
-DAY = 393
-DATE = "2026-12-18"
-MAIN_ID = "5Z_-UOwtbZQ"
-SHORT_ID = "iEKN0eV5B3Q"
+verse = ("소망의 하나님이 모든 기쁨과 평강을<br>"
+         "믿음 안에서 너희에게 충만하게 하사<br>"
+         "성령의 능력으로 소망이 넘치게 하시기를 원하노라")
+featured_tags = "로마서"
+DAY = 394
+DATE = "2026-12-19"
+MAIN_ID = "vEssqioTJ50"
+SHORT_ID = "kHzjTpLf1NA"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -88,15 +88,15 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"평안을 너희에게 끼치노니<br>곧 나의 평안을 너희에게 주노라"</p>
-        <p class="dl-note">세상이 주는 평안은 조건이 흔들리면 함께 사라집니다. 예수님이 주시는 평안은 상황이 아니라 관계에서 옵니다.</p>
+        <p class="dl-text">"소망의 하나님이 모든 기쁨과 평강을<br>믿음 안에서 너희에게 충만하게 하사"</p>
+        <p class="dl-note">소망의 근거는 내 형편이 아니라 하나님의 성품입니다. 기쁨과 평강은 믿음 안에서, 넘치는 소망은 성령의 능력으로 채워집니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">'끼치노니'는 유산을 남긴다는 뜻입니다. 세상이 주는 평안은 조건이 갖춰질 때 옵니다. 일이 잘되고, 사람이 알아주고, 몸이 건강할 때 말입니다.
-      그래서 조건이 흔들리면 그 평안도 같이 사라집니다. 그런데 예수님이 주시는 평안은 상황이 아니라 관계에서 옵니다.
-      함께 계신 아버지가 계시기 때문에 오는 평안입니다. 근심하지 말라는 것은 감정을 없애라는 말이 아니라, 근심이 있는 자리에 다른 것을 두라는 말입니다.</p>
+      <p class="feat-desc">하나님은 '소망의 하나님'으로 불립니다. 소망의 근거가 내 형편이 아니라 그분의 성품이라는 뜻입니다. 기쁨과 평강은 조건이 갖춰질 때가 아니라 '믿음 안에서' 충만해집니다.
+      그리고 소망이 넘치는 것은 내 의지의 크기가 아니라 성령의 능력으로 됩니다. '넘치게'는 그릇에 차고 마는 것으로 끝나지 않고 흘러 넘어 주변까지 적시는 것입니다.
+      그래서 소망이 바닥난 날에도 다시 채울 곳이 있습니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
