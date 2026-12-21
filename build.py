@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-394.json")
+word = load("word-395.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -51,14 +51,13 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("소망의 하나님이 모든 기쁨과 평강을<br>"
-         "믿음 안에서 너희에게 충만하게 하사<br>"
-         "성령의 능력으로 소망이 넘치게 하시기를 원하노라")
-featured_tags = "로마서"
-DAY = 394
-DATE = "2026-12-19"
-MAIN_ID = "vEssqioTJ50"
-SHORT_ID = "kHzjTpLf1NA"
+verse = ("여호와를 경외하는 것이 지식의 근본이어늘<br>"
+         "미련한 자는 지혜와 훈계를 멸시하느니라")
+featured_tags = "잠언"
+DAY = 395
+DATE = "2026-12-21"
+MAIN_ID = "6Ziux3kYoPQ"
+SHORT_ID = "VDwAUU5mbUw"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -88,15 +87,15 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"소망의 하나님이 모든 기쁨과 평강을<br>믿음 안에서 너희에게 충만하게 하사"</p>
-        <p class="dl-note">소망의 근거는 내 형편이 아니라 하나님의 성품입니다. 기쁨과 평강은 믿음 안에서, 넘치는 소망은 성령의 능력으로 채워집니다.</p>
+        <p class="dl-text">"여호와를 경외하는 것이<br>지식의 근본이어늘"</p>
+        <p class="dl-note">지식은 정보가 쌓이는 데서가 아니라 하나님을 하나님으로 인정하는 데서 시작됩니다. '경외'는 그 앞에 바르게 서는 것이며, 근본이 바로 서야 지식이 지혜가 됩니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">하나님은 '소망의 하나님'으로 불립니다. 소망의 근거가 내 형편이 아니라 그분의 성품이라는 뜻입니다. 기쁨과 평강은 조건이 갖춰질 때가 아니라 '믿음 안에서' 충만해집니다.
-      그리고 소망이 넘치는 것은 내 의지의 크기가 아니라 성령의 능력으로 됩니다. '넘치게'는 그릇에 차고 마는 것으로 끝나지 않고 흘러 넘어 주변까지 적시는 것입니다.
-      그래서 소망이 바닥난 날에도 다시 채울 곳이 있습니다.</p>
+      <p class="feat-desc">여호와를 경외하는 것이 지식의 근본입니다. '근본'은 시작이자 첫 자리라는 뜻으로, 지식은 정보가 쌓이는 데서가 아니라 하나님을 하나님으로 인정하는 데서 시작됩니다.
+      '경외'는 무서워 숨는 것이 아니라 그 앞에 바르게 서는 것입니다. 가르침을 가볍게 여기는 순간 지식은 교만이 되고, 근본이 바로 서야 지식이 지혜가 됩니다.
+      잠언 1장 전체가 지식의 첫 자리가 어디인지를 가리킵니다.</p>
 
       <div class="feat-actions">
         <details class="fold">

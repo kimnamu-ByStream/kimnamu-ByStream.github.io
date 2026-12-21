@@ -5,8 +5,16 @@
     "url": "https://www.youtube.com/@Sunlit_namu",
     "channelId": "UCbrhdv_Z3i4EehH6fVdjmnQ"
   },
-  "recentChecked": "2026-12-18",
+  "recentChecked": "2026-12-21",
   "recent": [
+    {
+      "day": 394,
+      "title": "기다림이 길어질 때, 소망은 어디서 올까?",
+      "ref": "로마서 15:13",
+      "id": "vEssqioTJ50",
+      "date": "2026-12-19",
+      "kind": "본편"
+    },
     {
       "day": 393,
       "title": "세상이 주는 평안, 왜 금방 사라질까?",
@@ -141,14 +149,6 @@
       "ref": "빌립보서 4:13",
       "id": "ViEBmQP6CAs",
       "date": "2026-11-18",
-      "kind": "본편"
-    },
-    {
-      "day": 376,
-      "title": "남들 다 하니까?",
-      "ref": "로마서 12:2",
-      "id": "iq-VWSgAIF8",
-      "date": "2026-11-17",
       "kind": "본편"
     }
   ]
