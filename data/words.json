@@ -5,8 +5,16 @@
     "url": "https://www.youtube.com/@Sunlit_namu",
     "channelId": "UCbrhdv_Z3i4EehH6fVdjmnQ"
   },
-  "recentChecked": "2026-12-21",
+  "recentChecked": "2026-12-22",
   "recent": [
+    {
+      "day": 395,
+      "title": "지식이 쌓여도, 근본은 어디에 있을까?",
+      "ref": "잠언 1:7",
+      "id": "6Ziux3kYoPQ",
+      "date": "2026-12-21",
+      "kind": "본편"
+    },
     {
       "day": 394,
       "title": "기다림이 길어질 때, 소망은 어디서 올까?",
@@ -141,14 +149,6 @@
       "ref": "시편 139:14",
       "id": "0jdQL-UnwNs",
       "date": "2026-11-29",
-      "kind": "본편"
-    },
-    {
-      "day": 377,
-      "title": "정말 다 할 수 있다?",
-      "ref": "빌립보서 4:13",
-      "id": "ViEBmQP6CAs",
-      "date": "2026-11-18",
       "kind": "본편"
     }
   ]

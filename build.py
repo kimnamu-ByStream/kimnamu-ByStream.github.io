@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-395.json")
+word = load("word-396.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -51,13 +51,14 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("여호와를 경외하는 것이 지식의 근본이어늘<br>"
-         "미련한 자는 지혜와 훈계를 멸시하느니라")
+verse = ("은을 구하는 것 같이 그것을 구하며<br>"
+         "감추인 보배를 찾는 것 같이 그것을 찾으면<br>"
+         "여호와 경외하기를 깨달으며 하나님을 알게 되리니")
 featured_tags = "잠언"
-DAY = 395
-DATE = "2026-12-21"
-MAIN_ID = "6Ziux3kYoPQ"
-SHORT_ID = "VDwAUU5mbUw"
+DAY = 396
+DATE = "2026-12-22"
+MAIN_ID = "DQyV6GfMmsA"
+SHORT_ID = "3AJC9CceWCs"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -87,15 +88,15 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"여호와를 경외하는 것이<br>지식의 근본이어늘"</p>
-        <p class="dl-note">지식은 정보가 쌓이는 데서가 아니라 하나님을 하나님으로 인정하는 데서 시작됩니다. '경외'는 그 앞에 바르게 서는 것이며, 근본이 바로 서야 지식이 지혜가 됩니다.</p>
+        <p class="dl-text">"여호와 경외하기를 깨달으며<br>하나님을 알게 되리니"</p>
+        <p class="dl-note">지혜는 우연히 줍는 것이 아니라 찾아야 얻는 것입니다. 찾는 자리에서 얻는 것은 요령이 아니라 하나님을 아는 것이며, 지혜의 출처는 하나님이십니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">여호와를 경외하는 것이 지식의 근본입니다. '근본'은 시작이자 첫 자리라는 뜻으로, 지식은 정보가 쌓이는 데서가 아니라 하나님을 하나님으로 인정하는 데서 시작됩니다.
-      '경외'는 무서워 숨는 것이 아니라 그 앞에 바르게 서는 것입니다. 가르침을 가볍게 여기는 순간 지식은 교만이 되고, 근본이 바로 서야 지식이 지혜가 됩니다.
-      잠언 1장 전체가 지식의 첫 자리가 어디인지를 가리킵니다.</p>
+      <p class="feat-desc">지혜는 우연히 줍는 것이 아니라 찾아야 얻는 것입니다. 은을 캐고 보배를 찾듯 귀를 기울이고 불러 구하며 찾아야 합니다. 그러나 찾는 자리에서 얻는 것은 요령이 아니라 하나님을 아는 것입니다.
+      지혜를 구하는 일은 결국 하나님을 찾는 일이고, 지혜의 출처는 하나님이십니다. 여호와는 지혜를 주시며 지식과 명철을 그 입에서 내십니다.
+      그래서 오늘 우리가 구하는 것은 요령이 아니라 하나님의 말씀 앞에 서는 마음입니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
