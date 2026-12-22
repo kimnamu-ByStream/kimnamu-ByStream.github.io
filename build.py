@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-396.json")
+word = load("word-397.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -51,14 +51,14 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("은을 구하는 것 같이 그것을 구하며<br>"
-         "감추인 보배를 찾는 것 같이 그것을 찾으면<br>"
-         "여호와 경외하기를 깨달으며 하나님을 알게 되리니")
+verse = ("너는 마음을 다하여 여호와를 의뢰하고<br>"
+         "네 명철을 의지하지 말라<br>"
+         "너는 범사에 그를 인정하라 그리하면 네 길을 지도하시리라")
 featured_tags = "잠언"
-DAY = 396
-DATE = "2026-12-22"
-MAIN_ID = "DQyV6GfMmsA"
-SHORT_ID = "3AJC9CceWCs"
+DAY = 397
+DATE = "2026-12-23"
+MAIN_ID = "HUeGAtSGu6M"
+SHORT_ID = "r_68qL5R-8s"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -88,15 +88,15 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"여호와 경외하기를 깨달으며<br>하나님을 알게 되리니"</p>
-        <p class="dl-note">지혜는 우연히 줍는 것이 아니라 찾아야 얻는 것입니다. 찾는 자리에서 얻는 것은 요령이 아니라 하나님을 아는 것이며, 지혜의 출처는 하나님이십니다.</p>
+        <p class="dl-text">"너는 마음을 다하여<br>여호와를 의뢰하고"</p>
+        <p class="dl-note">'의뢰'는 맡긴다는 뜻입니다. 내 생각과 판단을 내려놓고 모든 일에서 하나님을 먼저 인정할 때, 그분이 가야 할 길로 이끌어 주십니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">지혜는 우연히 줍는 것이 아니라 찾아야 얻는 것입니다. 은을 캐고 보배를 찾듯 귀를 기울이고 불러 구하며 찾아야 합니다. 그러나 찾는 자리에서 얻는 것은 요령이 아니라 하나님을 아는 것입니다.
-      지혜를 구하는 일은 결국 하나님을 찾는 일이고, 지혜의 출처는 하나님이십니다. 여호와는 지혜를 주시며 지식과 명철을 그 입에서 내십니다.
-      그래서 오늘 우리가 구하는 것은 요령이 아니라 하나님의 말씀 앞에 서는 마음입니다.</p>
+      <p class="feat-desc">'의뢰'는 맡긴다는 뜻입니다. 마음을 다해 주님께 맡기는 것입니다. '네 명철을 의지하지 말라'는 내 생각, 내 판단만 믿지 말라는 것이고, '범사에 그를 인정하라'는 모든 일에서 하나님을 먼저 생각하라는 뜻입니다.
+      지도하심은 어려움 없이 가게 하시는 것이 아니라, 가야 할 길로 이끌어 주시는 것입니다.
+      그래서 오늘은 내 생각을 내려놓고 주님께 맡기려 합니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
