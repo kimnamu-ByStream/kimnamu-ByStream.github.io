@@ -38,9 +38,9 @@
         "주기도문",
         "기도"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-21 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7064972 · 주문 #5155845 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7064972 · 주문 #5155845 · 2026-12-21 발매",
       "length": "2:57",
       "model": "V6-mini",
       "created": "2026-11-29",
@@ -56,7 +56,8 @@
           "나라도 주의 것 권세도 주의 것\n영광도 주의 것 영원히 주의 것"
         ]
       ],
-      "suno": "https://suno.com/song/cdee7f49-2543-475d-847d-499076172359"
+      "suno": "https://suno.com/song/cdee7f49-2543-475d-847d-499076172359",
+      "youtube": "https://youtu.be/g50bDoQtyB8"
     },
     {
       "id": "water-fire",
@@ -70,9 +71,9 @@
         "고난",
         "함께하심"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-21 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7065101 · 주문 #5155887 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7065101 · 주문 #5155887 · 2026-12-21 발매",
       "length": "3:41",
       "model": "V6",
       "created": "2026-12-10",
@@ -92,7 +93,8 @@
           "물 가운데 지날 때\n주님 나와 함께하시네\n강을 건너갈 때도"
         ]
       ],
-      "suno": "https://suno.com/song/db38cdf4-cf88-42aa-a24f-6b9e1a3bc799"
+      "suno": "https://suno.com/song/db38cdf4-cf88-42aa-a24f-6b9e1a3bc799",
+      "youtube": "https://youtu.be/hXEtTg4n2TI"
     },
     {
       "id": "never-alone",
@@ -106,9 +108,9 @@
         "위로",
         "약속"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-21 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7065192 · 주문 #5155967 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7065192 · 주문 #5155967 · 2026-12-21 발매",
       "length": "2:45",
       "model": "V6",
       "created": "2026-12-08",
@@ -128,7 +130,8 @@
           "결코 떠나지 않으리\n버리지도 않으리\n약속하신 그 말씀이\n오늘 나를 일으키네"
         ]
       ],
-      "suno": "https://suno.com/song/cfacf0ae-bd9f-4573-a6b6-2558281d8277"
+      "suno": "https://suno.com/song/cfacf0ae-bd9f-4573-a6b6-2558281d8277",
+      "youtube": "https://youtu.be/Mjn-WjPPTyg"
     },
     {
       "id": "grace",
@@ -142,9 +145,9 @@
         "은혜",
         "약함"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-21 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7065265 · 주문 #5156003 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7065265 · 주문 #5156003 · 2026-12-21 발매",
       "length": "3:58",
       "model": "V6",
       "created": "2026-12-04",
@@ -160,7 +163,8 @@
           "나는 다 잘하지 못해요\n그래도 괜찮아요\n주님이 나를 부르신 건\n완벽해서가 아니니까"
         ]
       ],
-      "suno": "https://suno.com/song/ce715143-d5d5-42ac-9d90-470e417c12fa"
+      "suno": "https://suno.com/song/ce715143-d5d5-42ac-9d90-470e417c12fa",
+      "youtube": "https://youtu.be/tfaxxL0TXt0"
     },
     {
       "id": "be-bold",
@@ -174,16 +178,17 @@
         "담대함",
         "부르심"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-23 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7076145 · 주문 #5164987 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7076145 · 주문 #5164987 · 2026-12-23 발매",
       "length": "2:25",
       "model": "V6",
       "created": "2026-12-12",
       "mood": "124 BPM · 판화 리스그래프 커버",
       "meditation": "모세가 죽은 뒤, 여호수아에게 주어진 첫 말씀이 \"담대하라\"였습니다. 담대함은 성격이 아니라 명령이고, 그 명령에는 이유가 붙어 있습니다. 어디로 가든지 함께 하신다는 것. 아이들에게 들려주고 싶은 말이라 제목을 \"얘들아\"로 시작했습니다.",
       "lyrics": [],
-      "suno": "https://suno.com/song/6c9eb278-eab7-4a6a-bb68-1e51b66e870f"
+      "suno": "https://suno.com/song/6c9eb278-eab7-4a6a-bb68-1e51b66e870f",
+      "youtube": "https://youtu.be/MwtGOtq2-SY"
     },
     {
       "id": "tree-stream",
@@ -197,9 +202,9 @@
         "뿌리",
         "열매"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-23 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7076311 · 주문 #5165112 · Processing · 리드미컬 버전",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7076311 · 주문 #5165112 · 2026-12-23 발매 · 리드미컬 버전",
       "length": "2:38",
       "model": "V6",
       "created": "2026-12-12",
@@ -219,7 +224,8 @@
           "무더운 날에도 두려움 없고\n마르는 해에도 청청하리\n물가로 뿌리 뻗은 나무처럼\n주님 안에 나 있으니"
         ]
       ],
-      "suno": "https://suno.com/song/8582b337-1963-44b9-a098-fb32bc72a54c"
+      "suno": "https://suno.com/song/8582b337-1963-44b9-a098-fb32bc72a54c",
+      "youtube": "https://youtu.be/_OJsRiv20OQ"
     },
     {
       "id": "stream-planted",
@@ -233,16 +239,17 @@
         "시냇가",
         "여성 보컬"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-23 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7076327 · 주문 #5165127 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7076327 · 주문 #5165127 · 2026-12-23 발매",
       "length": "2:51",
       "model": "V6",
       "created": "2026-12-12",
       "mood": "여성 보컬 · 리드미컬 · 한지 판화 커버",
       "meditation": "같은 구절을 나무가 아니라 물의 자리에서 다시 쓴 곡입니다. 나무를 심고, 뿌리를 적시고, 가뭄에도 마르지 않게 붙들어 두는 쪽의 시선입니다. 사람을 세우는 일을 하는 이들의 노래이기도 합니다. 두 곡은 한지 판화 짝으로 커버를 맞췄습니다.",
       "lyrics": [],
-      "suno": ""
+      "suno": "",
+      "youtube": "https://youtu.be/5meho0E1ytc"
     },
     {
       "id": "tree-stream-ballad",
