@@ -5,8 +5,16 @@
     "url": "https://www.youtube.com/@Sunlit_namu",
     "channelId": "UCbrhdv_Z3i4EehH6fVdjmnQ"
   },
-  "recentChecked": "2026-12-23",
+  "recentChecked": "2026-12-24",
   "recent": [
+    {
+      "day": 397,
+      "title": "내 명철을 의지하지 말고, 무엇을 의뢰할까요?",
+      "ref": "잠언 3:5-6",
+      "id": "HUeGAtSGu6M",
+      "date": "2026-12-23",
+      "kind": "본편"
+    },
     {
       "day": 396,
       "title": "보물을 찾듯 지혜를 찾으면, 무엇을 만날까요?",
@@ -141,14 +149,6 @@
       "ref": "시편 34:18",
       "id": "9vktfSz9mak",
       "date": "2026-12-01",
-      "kind": "본편"
-    },
-    {
-      "day": 379,
-      "title": "앞날이 막막할 때?",
-      "ref": "예레미야 29:11",
-      "id": "FGDd00xTkdo",
-      "date": "2026-11-30",
       "kind": "본편"
     }
   ]

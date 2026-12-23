@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-397.json")
+word = load("word-398.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -51,14 +51,13 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("너는 마음을 다하여 여호와를 의뢰하고<br>"
-         "네 명철을 의지하지 말라<br>"
-         "너는 범사에 그를 인정하라 그리하면 네 길을 지도하시리라")
+verse = ("무릇 지킬만한 것보다 더욱 네 마음을 지키라<br>"
+         "생명의 근원이 이에서 남이니라")
 featured_tags = "잠언"
-DAY = 397
-DATE = "2026-12-23"
-MAIN_ID = "HUeGAtSGu6M"
-SHORT_ID = "r_68qL5R-8s"
+DAY = 398
+DATE = "2026-12-24"
+MAIN_ID = "hJDadD7tQuI"
+SHORT_ID = "Txb5W1bobcY"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -88,15 +87,15 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"너는 마음을 다하여<br>여호와를 의뢰하고"</p>
-        <p class="dl-note">'의뢰'는 맡긴다는 뜻입니다. 내 생각과 판단을 내려놓고 모든 일에서 하나님을 먼저 인정할 때, 그분이 가야 할 길로 이끌어 주십니다.</p>
+        <p class="dl-text">"무릇 지킬만한 것보다<br>더욱 네 마음을 지키라"</p>
+        <p class="dl-note">'마음'은 생각과 선택, 삶의 방향이 시작되는 중심입니다. 다른 무엇보다 먼저 마음을 주님 안에서 지킬 때, 생명의 근원이 맑게 흐릅니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">'의뢰'는 맡긴다는 뜻입니다. 마음을 다해 주님께 맡기는 것입니다. '네 명철을 의지하지 말라'는 내 생각, 내 판단만 믿지 말라는 것이고, '범사에 그를 인정하라'는 모든 일에서 하나님을 먼저 생각하라는 뜻입니다.
-      지도하심은 어려움 없이 가게 하시는 것이 아니라, 가야 할 길로 이끌어 주시는 것입니다.
-      그래서 오늘은 내 생각을 내려놓고 주님께 맡기려 합니다.</p>
+      <p class="feat-desc">'마음'은 단순한 기분이 아니라 생각과 선택, 삶의 방향이 시작되는 중심입니다. '생명의 근원'은 내 하루와 말과 행동이 흘러나오는 샘물과 같습니다.
+      샘물이 깨끗해야 흐르는 물도 맑듯, 마음을 지켜야 삶도 바르게 흐릅니다.
+      그래서 오늘은 다른 무엇보다 내 마음을 주님 안에서 지키려 합니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
