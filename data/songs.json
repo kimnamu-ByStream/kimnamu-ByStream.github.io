@@ -263,9 +263,9 @@
         "뿌리",
         "원곡"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-24 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7085077 · 주문 #5171413 · Processing · 72 BPM 원곡",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7085077 · 주문 #5171413 · 2026-12-24 발매 · 72 BPM 원곡",
       "length": "3:28",
       "model": "V6",
       "created": "2026-12-10",
@@ -285,7 +285,8 @@
           "무더운 날에도 두려움 없고\n마르는 해에도 청청하리\n물가로 뿌리 뻗은 나무처럼\n주님 안에 나 있으니"
         ]
       ],
-      "suno": "https://suno.com/song/a6d71e5d-2202-4059-83cc-dadaf3d13491"
+      "suno": "https://suno.com/song/a6d71e5d-2202-4059-83cc-dadaf3d13491",
+      "youtube": "https://youtu.be/Pqi1qNNG8Bs"
     },
     {
       "id": "fear-of-lord",
@@ -299,9 +300,9 @@
         "지혜",
         "경외"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-24 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7083668 · 주문 #5170427 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7083668 · 주문 #5170427 · 2026-12-24 발매",
       "length": "3:30",
       "model": "V6",
       "created": "2026-12-13",
@@ -317,7 +318,8 @@
           "여호와를 경외하는 것, 그것이 지식의 근본이라\n세상이 흔들려도 무너지지 않을 반석 위에 서리라\n주의 음성을 듣는 자는 평안히 살며\n재앙의 두려움 없이 안전하리라"
         ]
       ],
-      "suno": "https://suno.com/song/9cf99598-5bd6-482c-9a36-625e9aa06c19"
+      "suno": "https://suno.com/song/9cf99598-5bd6-482c-9a36-625e9aa06c19",
+      "youtube": "https://youtu.be/v5LUcBiTvao"
     },
     {
       "id": "holy-almighty-king",
@@ -331,9 +333,9 @@
         "거룩",
         "전능"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-24 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7084236 · 주문 #5170746 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7084236 · 주문 #5170746 · 2026-12-24 발매",
       "length": "5:04",
       "model": "V6",
       "created": "2026-12-13",
@@ -353,7 +355,8 @@
           "할렐루야, 전능하신 주\n하늘의 천군 천사 함께 노래하네\n할렐루야, 위대하신 왕\n영원부터 영원까지 찬양받으실 주님"
         ]
       ],
-      "suno": "https://suno.com/song/2a1a7a6e-67ec-46a1-909b-eedf8d7eaca4"
+      "suno": "https://suno.com/song/2a1a7a6e-67ec-46a1-909b-eedf8d7eaca4",
+      "youtube": "https://youtu.be/XQT6LlKRuD8"
     },
     {
       "id": "today-savior",
@@ -367,9 +370,9 @@
         "성탄",
         "구주"
       ],
-      "status": "soon",
-      "statusLabel": "2026.12.24 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7088633 · 주문 #5174191 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7088633 · 주문 #5174191 · 2026-12-24 발매",
       "length": "2:44",
       "model": "V6",
       "created": "2026-12-14",
@@ -390,7 +393,7 @@
         ]
       ],
       "suno": "https://suno.com/song/1ee92b69-741a-4ac3-bd69-0597e6bc0b6c",
-      "youtube": "https://youtu.be/nQ2NiFTd02A",
+      "youtube": "https://youtu.be/HsW9HG3dn4Y",
       "image": "assets/img/today-savior-teaser.jpg"
     },
     {
