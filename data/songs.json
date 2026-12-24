@@ -408,9 +408,9 @@
         "성탄",
         "아이들"
       ],
-      "status": "soon",
-      "statusLabel": "2026-12-25 발매 예정",
-      "statusDetail": "디토 뮤직 · 릴리즈 7088943 · 주문 #5174499 · Processing",
+      "status": "released",
+      "statusLabel": "배포 완료",
+      "statusDetail": "디토 뮤직 · 릴리즈 7088943 · 주문 #5174499 · 2026-12-25 발매",
       "length": "1:50",
       "model": "V6",
       "created": "2026-12-14",
@@ -431,7 +431,7 @@
         ]
       ],
       "suno": "https://suno.com/song/2512fbd2-2d10-4f2a-9e19-d03e22c5c666",
-      "youtube": "https://youtu.be/pjM3-Rqp2XU",
+      "youtube": "https://youtu.be/9ZC-ijz7Z3M",
       "image": "assets/img/ring-ring-joy-teaser.jpg"
     },
     {
