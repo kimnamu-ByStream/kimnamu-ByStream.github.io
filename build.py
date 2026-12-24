@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-398.json")
+word = load("word-399.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -51,13 +51,15 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("무릇 지킬만한 것보다 더욱 네 마음을 지키라<br>"
-         "생명의 근원이 이에서 남이니라")
+verse = ("대저 사람의 길은 여호와의 눈 앞에 있나니<br>"
+         "그가 그 모든 길을 평탄케 하시느니라")
+verse_en = ("For the ways of man are before the eyes of the LORD, "
+            "and he pondereth all his goings.")
 featured_tags = "잠언"
-DAY = 398
-DATE = "2026-12-24"
-MAIN_ID = "hJDadD7tQuI"
-SHORT_ID = "Txb5W1bobcY"
+DAY = 399
+DATE = "2026-12-25"
+MAIN_ID = "3WaJmD1fTP4"
+SHORT_ID = "LzW7xWJVfs0"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -67,7 +69,8 @@ featured = f"""
     <p class="feat-ref">{word['ref']} <span class="sep">·</span> {DATE} <span class="sep">·</span> 본편 + 쇼츠</p>
     <blockquote class="verse">
       <p class="verse-text">{verse}</p>
-      <cite>{word['ref']} · 개역한글</cite>
+      <p class="verse-en">{verse_en}</p>
+      <cite>{word['ref']} · 개역한글 · KJV</cite>
     </blockquote>
   </header>
 
@@ -87,15 +90,15 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"무릇 지킬만한 것보다<br>더욱 네 마음을 지키라"</p>
-        <p class="dl-note">'마음'은 생각과 선택, 삶의 방향이 시작되는 중심입니다. 다른 무엇보다 먼저 마음을 주님 안에서 지킬 때, 생명의 근원이 맑게 흐릅니다.</p>
+        <p class="dl-text">"대저 사람의 길은<br>여호와의 눈 앞에 있나니"</p>
+        <p class="dl-note">하나님이 보고 계신다는 말은 감시가 아니라, 내 모든 길을 살피시고 바른 길로 인도하시겠다는 사랑의 약속입니다. 아무도 보지 않는 곳에서도 우리는 혼자가 아닙니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">'마음'은 단순한 기분이 아니라 생각과 선택, 삶의 방향이 시작되는 중심입니다. '생명의 근원'은 내 하루와 말과 행동이 흘러나오는 샘물과 같습니다.
-      샘물이 깨끗해야 흐르는 물도 맑듯, 마음을 지켜야 삶도 바르게 흐릅니다.
-      그래서 오늘은 다른 무엇보다 내 마음을 주님 안에서 지키려 합니다.</p>
+      <p class="feat-desc">하나님이 보고 계신다는 말은 우리를 감시하고 혼내려는 뜻이 아닙니다. 내 발걸음을 하나하나 살피시며 바른 길로 인도하시겠다는 사랑의 약속입니다.
+      '평탄케 하신다'는 원문에는 모든 길을 저울질하고 깊이 살피신다는 뜻도 담겨 있습니다.
+      그래서 아무도 보지 않는 곳에서도 우리는 혼자가 아닙니다.</p>
 
       <div class="feat-actions">
         <details class="fold">

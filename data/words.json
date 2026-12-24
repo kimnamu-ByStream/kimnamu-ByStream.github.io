@@ -5,8 +5,16 @@
     "url": "https://www.youtube.com/@Sunlit_namu",
     "channelId": "UCbrhdv_Z3i4EehH6fVdjmnQ"
   },
-  "recentChecked": "2026-12-24",
+  "recentChecked": "2026-12-25",
   "recent": [
+    {
+      "day": 398,
+      "title": "세상에서 가장 먼저 지켜야 할 것은 무엇일까요?",
+      "ref": "잠언 4:23",
+      "id": "hJDadD7tQuI",
+      "date": "2026-12-24",
+      "kind": "본편"
+    },
     {
       "day": 397,
       "title": "내 명철을 의지하지 말고, 무엇을 의뢰할까요?",
@@ -141,14 +149,6 @@
       "ref": "미가 5:2",
       "id": "igaOswsQ8cI",
       "date": "2026-12-03",
-      "kind": "본편"
-    },
-    {
-      "day": 380,
-      "title": "마음이 무너질 때?",
-      "ref": "시편 34:18",
-      "id": "9vktfSz9mak",
-      "date": "2026-12-01",
       "kind": "본편"
     }
   ]
