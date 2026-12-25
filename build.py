@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-399.json")
+word = load("word-400.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -51,15 +51,15 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("대저 사람의 길은 여호와의 눈 앞에 있나니<br>"
-         "그가 그 모든 길을 평탄케 하시느니라")
-verse_en = ("For the ways of man are before the eyes of the LORD, "
-            "and he pondereth all his goings.")
+verse = ("대저 명령은 등불이요 법은 빛이요<br>"
+         "훈계의 책망은 곧 생명의 길이라")
+verse_en = ("For the commandment is a lamp; and the law is light; "
+            "and reproofs of instruction are the way of life:")
 featured_tags = "잠언"
-DAY = 399
-DATE = "2026-12-25"
-MAIN_ID = "3WaJmD1fTP4"
-SHORT_ID = "LzW7xWJVfs0"
+DAY = 400
+DATE = "2026-12-26"
+MAIN_ID = "Q4-tcLgCo6k"
+SHORT_ID = "txV-LALC0CY"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -90,15 +90,14 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"대저 사람의 길은<br>여호와의 눈 앞에 있나니"</p>
-        <p class="dl-note">하나님이 보고 계신다는 말은 감시가 아니라, 내 모든 길을 살피시고 바른 길로 인도하시겠다는 사랑의 약속입니다. 아무도 보지 않는 곳에서도 우리는 혼자가 아닙니다.</p>
+        <p class="dl-text">"대저 명령은 등불이요<br>법은 빛이요"</p>
+        <p class="dl-note">하나님의 명령과 법은 우리를 가두는 규칙이 아니라, 어두운 밤길에서 발밑을 밝혀 주는 등불이고 갈림길에서 생명으로 인도하는 빛입니다. 때로 따가운 훈계도 결국 나를 살리는 사랑의 길입니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">하나님이 보고 계신다는 말은 우리를 감시하고 혼내려는 뜻이 아닙니다. 내 발걸음을 하나하나 살피시며 바른 길로 인도하시겠다는 사랑의 약속입니다.
-      '평탄케 하신다'는 원문에는 모든 길을 저울질하고 깊이 살피신다는 뜻도 담겨 있습니다.
-      그래서 아무도 보지 않는 곳에서도 우리는 혼자가 아닙니다.</p>
+      <p class="feat-desc">하나님의 명령과 법은 우리를 가두는 무거운 규칙이 아닙니다. 어두운 밤길에서 발밑을 밝혀 주는 등불이고, 헷갈리는 갈림길에서 생명으로 인도해 주는 빛입니다.
+      때로 말씀의 훈계가 따갑게 들릴 때도 있지만, 그 책망이 결국 우리를 살리는 길로 이끌어 줍니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
