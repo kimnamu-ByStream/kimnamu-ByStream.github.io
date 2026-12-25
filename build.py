@@ -20,7 +20,7 @@ D = lambda *p: os.path.join(HERE, *p)
 
 load = lambda name: json.load(open(D("data", name), encoding="utf-8"))
 
-word = load("word-400.json")
+word = load("word-401.json")
 songs = load("songs.json")
 words = load("words.json")
 webtoons = load("webtoons.json")
@@ -51,15 +51,15 @@ BOOK_CHIPS = "".join(
     f'<button class="chip chip-sm" data-book="{b}" type="button">{b}</button>' for b in BOOKS)
 
 # ---------- 오늘의 말씀 ----------
-verse = ("대저 명령은 등불이요 법은 빛이요<br>"
-         "훈계의 책망은 곧 생명의 길이라")
-verse_en = ("For the commandment is a lamp; and the law is light; "
-            "and reproofs of instruction are the way of life:")
+verse = ("내 명령을 지켜서 살며 내 법을 네 눈동자처럼 지키라<br>"
+         "이것을 네 손가락에 매며 이것을 네 마음판에 새기라")
+verse_en = ("Keep my commandments, and live; and my law as the apple of thine eye. "
+            "Bind them upon thy fingers, write them upon the table of thine heart.")
 featured_tags = "잠언"
-DAY = 400
-DATE = "2026-12-26"
-MAIN_ID = "Q4-tcLgCo6k"
-SHORT_ID = "txV-LALC0CY"
+DAY = 401
+DATE = "2026-12-28"
+MAIN_ID = "vIxNpAgCoUo"
+SHORT_ID = "vcAXPy5zdII"
 
 featured = f"""
 <article class="card card-featured" data-cat="word" data-books="{featured_tags}">
@@ -90,14 +90,15 @@ featured = f"""
       </div>
       <aside class="daily-line">
         <p class="dl-label">오늘의 한 줄</p>
-        <p class="dl-text">"대저 명령은 등불이요<br>법은 빛이요"</p>
-        <p class="dl-note">하나님의 명령과 법은 우리를 가두는 규칙이 아니라, 어두운 밤길에서 발밑을 밝혀 주는 등불이고 갈림길에서 생명으로 인도하는 빛입니다. 때로 따가운 훈계도 결국 나를 살리는 사랑의 길입니다.</p>
+        <p class="dl-text">"내 명령을 지켜서 살며<br>내 법을 네 눈동자처럼 지키라"</p>
+        <p class="dl-note">우리는 작은 먼지만 날아와도 눈을 감고 손으로 가릴 만큼 눈동자를 소중히 지킵니다. 하나님 말씀을 그만큼 소중히 여기고 손가락에 매듯 늘 보며 마음판에 새기듯 깊이 품으면, 흔들리는 순간에도 그 말씀이 우리를 지켜 줍니다.</p>
       </aside>
     </div>
 
     <div class="feat-body">
-      <p class="feat-desc">하나님의 명령과 법은 우리를 가두는 무거운 규칙이 아닙니다. 어두운 밤길에서 발밑을 밝혀 주는 등불이고, 헷갈리는 갈림길에서 생명으로 인도해 주는 빛입니다.
-      때로 말씀의 훈계가 따갑게 들릴 때도 있지만, 그 책망이 결국 우리를 살리는 길로 이끌어 줍니다.</p>
+      <p class="feat-desc">잠언 7장은 세상의 달콤한 유혹 속으로 걸어 들어가기 전에 먼저 마음을 단단히 붙들라고 당부하는 말씀입니다.
+      우리는 눈동자를 본능적으로 지킵니다. 작은 먼지만 날아와도 눈을 감고 손으로 가릴 만큼 소중하게 여깁니다.
+      하나님 말씀을 그만큼 소중히 여기고 마음판에 깊이 새기면 흔들리는 순간에도 그 말씀이 우리를 지켜 줍니다.</p>
 
       <div class="feat-actions">
         <details class="fold">
